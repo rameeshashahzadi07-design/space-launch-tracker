@@ -1,0 +1,6 @@
+requests
+pydantic
+pydantic-settings
+pandas
+plotly
+streamlit
