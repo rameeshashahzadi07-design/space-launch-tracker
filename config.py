@@ -11,7 +11,7 @@ REJECTED_PATH = DATA_DIR / "rejected.csv"
 class Settings(BaseSettings):
     """Values come from .env and are type-checked."""
     model_config = SettingsConfigDict(env_file=BASE_DIR / ".env")
-    api_url: str
+    api_url: str = "https://ll.thespacedevs.com/2.2.0/launch/previous/"
     api_key: str = ""
     pages: int = Field(10, ge=1, le=15)
     limit: int = Field(25, ge=1, le=100)
